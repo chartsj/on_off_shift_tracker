@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pytest
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# Mac/Linux junk files
+.DS_Store
+
+.vscode/
+*.code-workspace
+
+
+*.csv
